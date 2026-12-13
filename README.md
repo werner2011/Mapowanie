@@ -1,4 +1,6 @@
-# DNA Restriction Mapping – Partial Digest Problem
+# DNA Restriction Mapping – Partial Digest Pro
+
+**Language:** English | [Polski](README_PL.md)
 
 An exact algorithm for reconstructing DNA restriction maps from a multiset of pairwise distances. The solver is implemented in C++, with a Python script for generating reproducible synthetic test instances.
 
