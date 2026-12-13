@@ -132,7 +132,7 @@ int main(void)
 {
     string nazwa_pliku;
     cout << "Podaj nazwe pliku: ";
-    cin >> nazwa_pliku;
+    getline(cin, nazwa_pliku);
     vector<int> A;
     if (!Wczytaj(nazwa_pliku, A) || A.empty())
     {

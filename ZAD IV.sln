@@ -3,7 +3,7 @@ Microsoft Visual Studio Solution File, Format Version 12.0
 # Visual Studio Version 17
 VisualStudioVersion = 17.14.36705.20 d17.14
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "ZAD IV", "ZAD IV\ZAD IV.vcxproj", "{5B73A502-9D34-483E-A52C-BDB98E31EDBA}"
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "ZAD IV", "ZAD_IV\ZAD IV.vcxproj", "{5B73A502-9D34-483E-A52C-BDB98E31EDBA}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
