@@ -8,6 +8,10 @@ The Partial Digest Problem (PDP), also known as the Turnpike Problem, is a combi
 
 For `k` internal restriction sites, there are `k + 2` points (including both endpoints) and `(k + 2)(k + 1)/2` input distances. Repeated distances must be preserved.
 
+$$
+m=|A|=\binom{k+2}{2}=\frac{(k+2)(k+1)}{2}.
+$$
+
 The program returns one valid restriction map as the lengths of consecutive DNA segments. A map and its mirror image yield the same distance multiset; in general, other distinct maps may also be valid.
 
 ## Algorithm
