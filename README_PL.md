@@ -42,7 +42,7 @@ $$
 Multizbiór odległości wejściowych definiujemy jako:
 
 $$
-A=\{\!\{x_j-x_i:0\leq i<j\leq k+1\}\!\}
+A=\lbrace\!\lbrace x_j-x_i : 0\leq i \lt j\leq k+1 \rbrace\!\rbrace
 $$
 
 Dla k wewnętrznych miejsc restrykcyjnych liczba wszystkich punktów, uwzględniając oba końce cząsteczki, wynosi:
