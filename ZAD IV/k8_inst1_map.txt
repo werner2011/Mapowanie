@@ -1,0 +1,5 @@
+k = 8
+segmenty: 20 18 6 14 57 49 54 39 5
+pozycje: 0 20 38 44 58 115 164 218 257 262
+L = 262
+Uwaga: rozwiazanie moze byc w odbiciu (symetria).

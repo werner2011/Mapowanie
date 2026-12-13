@@ -1,0 +1,5 @@
+k = 8
+segmenty: 29 36 36 40 40 46 50 36 57
+pozycje: 0 29 65 101 141 181 227 277 313 370
+L = 370
+Uwaga: rozwiazanie moze byc w odbiciu (symetria).

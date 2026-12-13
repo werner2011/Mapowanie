@@ -1,0 +1,5 @@
+k = 11
+segmenty: 6 6 3 3 16 6 6 16 16 3 6 6
+pozycje: 0 6 12 15 18 34 40 46 62 78 81 87 93
+L = 93
+Uwaga: rozwiazanie moze byc w odbiciu (symetria).

@@ -1,0 +1,5 @@
+k = 5
+segmenty: 17 28 56 6 46 57
+pozycje: 0 17 45 101 107 153 210
+L = 210
+Uwaga: rozwiazanie moze byc w odbiciu (symetria).

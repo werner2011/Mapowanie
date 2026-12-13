@@ -1,0 +1,21 @@
+﻿# Visual Studio
+.vs/
+x64/
+x86/
+Debug/
+Release/
+*.user
+*.suo
+*.obj
+*.exe
+*.pdb
+*.ilk
+*.tlog
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Temporary files
+*.tmp
